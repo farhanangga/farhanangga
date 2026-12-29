@@ -57,10 +57,6 @@ from designing interfaces in Figma to shipping them with modern frameworks and R
 </div>
 
 ## 🔥 Coding Streak
-
-
-## 🔥 Coding Streak
-
 <div align="center">
   <img
     src="https://streak-stats.demolab.com?user=farhanangga&theme=tokyonight&hide_border=true&timezone=Asia/Jakarta"
