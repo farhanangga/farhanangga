@@ -58,9 +58,16 @@ from designing interfaces in Figma to shipping them with modern frameworks and R
 
 ## 🔥 Coding Streak
 
+
+## 🔥 Coding Streak
+
 <div align="center">
-<img src="https://streak-stats.demolab.com?user=farhanangga&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img
+    src="https://streak-stats.demolab.com?user=farhanangga&theme=tokyonight&hide_border=true&timezone=Asia/Jakarta"
+    alt="GitHub Streak"
+  />
 </div>
+
 
 ---
 
